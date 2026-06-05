@@ -44,7 +44,7 @@ Index: buildroot-2020.02.3-lx2162au26z/package/restool/restool.mk
 +################################################################################
 +
 +RESTOOL_VERSION = LSDK-20.04
-+RESTOOL_SITE = https://source.codeaurora.org/external/qoriq/qoriq-components/restool
++RESTOOL_SITE = https://github.com/nxp-qoriq/restool
 +RESTOOL_SITE_METHOD = git
 +RESTOOL_SCRIPT_SYMLINKS = ls-addmux ls-addsw ls-addni ls-listni ls-listmac
 +#RESTOOL_CFLAGS += -Icommon

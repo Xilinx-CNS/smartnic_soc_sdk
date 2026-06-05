@@ -35,7 +35,7 @@ Index: buildroot-2020.02.3-lx2162au26z/package/suc/suc.mk
 +SUC_VERSION = 0.1
 +SUC_SITE = $(TOPDIR)/../../../../package/suc_comms
 +SUC_SITE_METHOD = local
-+#RESTOOL_SITE = https://source.codeaurora.org/external/qoriq/qoriq-components/restool
++#RESTOOL_SITE = https://github.com/nxp-qoriq/restool
 +#RESTOOL_SITE_METHOD = git
 +#RESTOOL_SCRIPT_SYMLINKS = ls-addmux ls-addsw ls-addni ls-listni ls-listmac
 +

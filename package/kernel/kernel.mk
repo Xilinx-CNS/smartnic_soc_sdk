@@ -23,8 +23,8 @@ endif
 
 ifdef SNIC_KERNEL_NXP
 kernel_REPO_GIT=y
-kernel_REPO:=https://source.codeaurora.org/external/qoriq/qoriq-components
-kernel_REPO_URL:=https://source.codeaurora.org/external/qoriq/qoriq-components/linux
+kernel_REPO:=https://github.com/nxp-qoriq/
+kernel_REPO_URL:=https://github.com/nxp-qoriq/linux
 kernel_REPO_NAME=linux-nxp
 
 kernel_VER:=$(QORIQ_TAG)
